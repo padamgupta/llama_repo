@@ -1,0 +1,22 @@
+# Environment variables
+.env
+.venv
+
+
+# Python virtual environment directories
+venv/
+env/
+
+# Byte-code files
+*.pyc
+
+# IDE/OS specific files (optional but recommended)
+.vscode/
+__pycache__/
+.idea/
+etc/
+include/
+Lib/
+Scripts/
+share/
+pyvenv.cfg
